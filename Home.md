@@ -2,9 +2,9 @@
 
 ### Step 1 - Find the correct version for your CMSSW release
 
-| CMSSW         | Tag         | Instructions |
-| ------------- |-------------|--------------|
-| CMSSW 5.3.18  | `53x_v1.0`  | [dependencies][1] |
+| CMSSW         | Tag         | PatTopProduction tag | Instructions |
+| ------------- |-------------|:--------------------:|--------------|
+| CMSSW 5.3.18  | `53x_v1.0`  | `53x_v1.0` or more recent | [dependencies][1] |
 
 ### Step 2 - Setup dependencies
 
@@ -12,7 +12,7 @@ If you already have installed PatTopProduction, you should already have most of 
 
 Follow the *dependencies* instructions indicated in the link in the table corresponding to the version you want to install
 
-### Step 3 - Install the PatTopProduction package
+### Step 3 - Install the PatExtractor package
 
 Be sure to be in the `src` directory of the CMSSW release.
 
