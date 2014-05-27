@@ -8,6 +8,8 @@
 
 ### Step 2 - Setup dependencies
 
+If you already have installed PatTopProduction, you should already have most of the dependencies. Check before installing!
+
 Follow the *dependencies* instructions indicated in the link in the table corresponding to the version you want to install
 
 ### Step 3 - Install the PatTopProduction package
