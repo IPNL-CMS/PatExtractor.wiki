@@ -13,6 +13,7 @@ Follow the *dependencies* instructions indicated in the link in the table corres
 ### Step 3 - Install the PatTopProduction package
 
 Be sure to be in the `src` directory of the CMSSW release.
+
     mkdir Extractors
     cd Extractors
     git clone https://github.com/IPNL-CMS/PatExtractor.git
