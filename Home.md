@@ -4,7 +4,7 @@
 
 | CMSSW         | Tag         | PatTopProduction tag | Instructions |
 | ------------- |-------------|:--------------------:|--------------|
-| CMSSW 5.3.18  | `53x_v1.0`  | `53x_v1.0` or more recent | [dependencies][1] |
+| CMSSW 5.3.18  | `53x_v1.1`  | `53x_v1.0` or more recent | [dependencies][1] |
 
 ### Step 2 - Setup dependencies
 
