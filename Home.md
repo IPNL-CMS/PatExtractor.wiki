@@ -4,7 +4,8 @@
 
 | CMSSW         | Tag         | PatTopProduction tag | Instructions |
 | ------------- |-------------|:--------------------:|--------------|
-| CMSSW 5.3.18  | `53x_v1.4`  | `53x_v1.0` or more recent | [dependencies][1] |
+| CMSSW 5.3.18 or more recent  | `53x_v1.4`  | `53x_v1.1` or more recent | [dependencies][1] |
+| CMSSW 7.3.5 or more recent  | `73x_v1.0`  | `73x_v1.0` or more recent | [dependencies][2] |
 
 ### Step 2 - Setup dependencies
 
@@ -31,3 +32,4 @@ In the `src` directory of the CMSSW package, run
     scram b -j8
 
   [1]: https://github.com/IPNL-CMS/PatExtractor/blob/53x_v1.4/DEPENDENCIES.md
+  [2]: https://github.com/IPNL-CMS/PatExtractor/blob/73x_v1.0/DEPENDENCIES.md
